@@ -52,7 +52,7 @@ services:
   # in backend/.env and STORAGE_BUCKET_URL=http://localhost:9000 in frontend/.env.
   # Console: http://localhost:9001 (djext / djext-secret). See the README ("Storage").
   storage:
-    image: rustfs/rustfs:1.0.6
+    image: rustfs/rustfs:1.0.7
     profiles: [storage]
     command: /data
     environment:
